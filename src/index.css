@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fff2f2;
+    color: #2d2422;
+  }
+
+  body {
+    font-family: 'Assistant', system-ui, -apple-system, sans-serif;
+    background-color: #fff2f2;
+    color: #2d2422;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Newsreader', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 34s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Subtle paper grain feel on announcement bar & footer */
+.product-card-shadow {
+  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+}
+
+.product-card-shadow:hover {
+  border-color: #d3c2c0;
+  box-shadow: 0 10px 26px -12px rgba(44, 50, 46, 0.14);
+}
+
+/* Remove native select dropdown arrows cleanly across all browsers */
+select.clean-select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: none;
+}
+
+select.clean-select::-ms-expand {
+  display: none;
+}
