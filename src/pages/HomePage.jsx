@@ -62,34 +62,34 @@ export function HomePage() {
       <section className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pt-10 sm:pt-14 pb-16 sm:pb-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           {/* Sticky left editorial copy anchored across the 2-page artwork scroll */}
-          <div className="lg:col-span-5 lg:sticky lg:top-16 lg:min-h-[82vh] flex flex-col justify-center space-y-6 py-4 lg:py-8">
+          <div className="lg:col-span-5 lg:sticky lg:top-14 flex flex-col justify-center space-y-5 py-2 lg:pt-6 lg:pb-16">
             <p className="text-[12.5px] tracking-[0.16em] uppercase text-ink-muted">
               Original Artwork &amp; Keepsakes
             </p>
-            <h1 className="font-serif text-[44px] sm:text-[58px] lg:text-[68px] font-normal leading-[1.06] tracking-[-0.02em] text-ink">
+            <h1 className="font-serif text-[42px] sm:text-[56px] lg:text-[64px] font-normal leading-[1.06] tracking-[-0.02em] text-ink">
               Tiny treasures for hearts that miss home
             </h1>
-            <p className="text-[16px] sm:text-[17px] leading-[1.75] text-[#554c49] max-w-[480px]">
+            <p className="text-[15.5px] sm:text-[16.5px] leading-[1.72] text-[#554c49] max-w-[470px]">
               Hand-painted gouache postcards, 350 GSM matte bookmarks, cozy canvas tote bags,
               story-filled notebooks, and playful stickers — crafted with love and packed gently in
               our studio.
             </p>
-            <div className="flex flex-wrap items-center gap-4 pt-3">
+            <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
                 to="/collections/totebags"
-                className="h-[48px] px-8 rounded-[8px] bg-forest text-[#f7f3ee] text-[14.5px] inline-flex items-center gap-2 hover:bg-forest-light transition-colors"
+                className="h-[46px] px-8 rounded-[8px] bg-forest text-[#f7f3ee] text-[14.5px] inline-flex items-center gap-2 hover:bg-forest-light transition-colors"
               >
                 Shop tote bags
                 <ArrowRight className="w-4 h-4" strokeWidth={1.6} />
               </Link>
               <Link
                 to="/mail-club"
-                className="h-[48px] px-7 rounded-[8px] border border-[#4e4542] text-ink text-[14.5px] inline-flex items-center hover:bg-blush-soft transition-colors"
+                className="h-[46px] px-7 rounded-[8px] border border-[#4e4542] text-ink text-[14.5px] inline-flex items-center hover:bg-blush-soft transition-colors"
               >
                 Join the mail club
               </Link>
             </div>
-            <p className="hidden lg:block pt-8 text-[12px] tracking-[0.08em] uppercase text-ink-muted">
+            <p className="hidden lg:block pt-5 text-[12px] tracking-[0.08em] uppercase text-ink-muted">
               Scroll to explore the studio triptych ↓
             </p>
           </div>
