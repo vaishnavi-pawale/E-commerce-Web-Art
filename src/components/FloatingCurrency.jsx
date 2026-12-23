@@ -93,20 +93,9 @@ export function FloatingCurrency() {
   }, [])
 
   return (
-    <div ref={ref} className="fixed left-4 top-[36%] z-40 hidden md:block">
-      <button
-        type="button"
-        onClick={() => setOpen((v) => !v)}
-        className="flex items-center gap-1.5 bg-white border border-[#e3d9d7] rounded-[6px] px-2.5 py-1.5 shadow-[0_3px_12px_rgba(44,50,46,0.12)] hover:shadow-[0_4px_16px_rgba(44,50,46,0.18)] transition-shadow text-[12px] font-medium text-[#2d2422]"
-        aria-label="Change currency"
-      >
-        <FlagBadge code={active.flag} />
-        <span>{active.code}</span>
-        <ChevronDown className="w-3 h-3 text-[#665c59]" strokeWidth={1.7} />
-      </button>
-
+    <div ref={ref} className="fixed left-4 bottom-5 z-40 hidden md:block">
       {open && (
-        <div className="mt-1.5 bg-white border border-[#e3d9d7] rounded-[8px] shadow-xl py-1 w-40">
+        <div className="mb-1.5 bg-white border border-[#e3d9d7] rounded-[8px] shadow-xl py-1 w-40">
           {CURRENCIES.map((c) => (
             <button
               key={c.code}
@@ -126,6 +115,17 @@ export function FloatingCurrency() {
           ))}
         </div>
       )}
+
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        className="flex items-center gap-1.5 bg-white border border-[#e3d9d7] rounded-[6px] px-2.5 py-1.5 shadow-[0_3px_12px_rgba(44,50,46,0.12)] hover:shadow-[0_4px_16px_rgba(44,50,46,0.18)] transition-shadow text-[12px] font-medium text-[#2d2422]"
+        aria-label="Change currency"
+      >
+        <FlagBadge code={active.flag} />
+        <span>{active.code}</span>
+        <ChevronDown className="w-3 h-3 text-[#665c59]" strokeWidth={1.7} />
+      </button>
     </div>
   )
 }
